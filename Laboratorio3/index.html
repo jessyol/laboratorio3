@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API REST - Rick and Morty</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Investigación de API REST: Listado y Filtrado</h1>
+    <p>Este proyecto demuestra el consumo de una API REST pública (Rick and Morty)</p>
+
+    <div id="search-container">
+        <label for="search-input">Filtrar por nombre de personaje:</label>
+        <input type="text" id="search-input" placeholder="Ej. Rick Sanchez">
+    </div>
+
+    <div id="loading">Cargando personajes...</div>
+    <div id="character-list"></div>
+
+    <div id="metrics">
+        <h2>Métricas de Desempeño y Percepción</h2>
+        <p><strong>Tiempo de desarrollo (simulado):</strong> <span id="dev-time">3.5 horas</span></p>
+        <p><strong>Frecuencia de errores (simulados):</strong> <span id="error-count">5</span> errores detectados en la fase de implementación.</p>
+        <div id="errors-log">
+            <h4>Registro de errores comunes:</h4>
+            <ul>
+                <li>Error 1: URL de endpoint mal escrita (404 Not Found).</li>
+                <li>Error 2: Parámetro de filtro incorrecto (sin resultados).</li>
+                <li>Error 3: Malinterpretación de la estructura de la respuesta JSON.</li>
+            </ul>
+        </div>
+        <h3>Usabilidad Percibida (Escala Likert 1-5)</h3>
+        <ul>
+            <li>Facilidad para entender la documentación: <strong>4/5</strong></li>
+            <li>Rapidez para implementar la funcionalidad: <strong>5/5</strong></li>
+            <li>Intuitividad de los filtros de la API: <strong>4/5</strong></li>
+        </ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
